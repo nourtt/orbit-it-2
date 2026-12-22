@@ -1,0 +1,34 @@
+{
+  "initial": [
+    {
+      "file": "app.js",
+      "startup": true,
+      "bytes": 226202,
+      "gzip": 72720,
+      "luxon": 71129
+    }
+  ],
+  "optimized": [
+    {
+      "file": "app.js",
+      "startup": true,
+      "bytes": 145001,
+      "gzip": 47292,
+      "luxon": 0
+    },
+    {
+      "file": "Insights-R5LUYP6J.js",
+      "startup": false,
+      "bytes": 72066,
+      "gzip": 22413,
+      "luxon": 70877
+    },
+    {
+      "file": "chunk-CPRIGYHD.js",
+      "startup": true,
+      "bytes": 9569,
+      "gzip": 3995,
+      "luxon": 0
+    }
+  ]
+}

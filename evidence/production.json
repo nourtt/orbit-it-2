@@ -1,0 +1,317 @@
+{
+  "test": "load",
+  "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+  "frame": [
+    1200,
+    950
+  ],
+  "initial": {
+    "runs": [
+      {
+        "ready": 2150.7,
+        "save": 161.8,
+        "search": 224.1,
+        "insights": 58.3,
+        "elements": 80150,
+        "mounted": 5000,
+        "matches": 667,
+        "months": [
+          71,
+          75,
+          73,
+          67,
+          61,
+          78,
+          59,
+          57,
+          55,
+          69,
+          2,
+          0
+        ],
+        "startup": [
+          "app.js"
+        ],
+        "deferred": []
+      },
+      {
+        "ready": 1756,
+        "save": 150.7,
+        "search": 144.1,
+        "insights": 54.3,
+        "elements": 80150,
+        "mounted": 5000,
+        "matches": 667,
+        "months": [
+          71,
+          75,
+          73,
+          67,
+          61,
+          78,
+          59,
+          57,
+          55,
+          69,
+          2,
+          0
+        ],
+        "startup": [
+          "app.js"
+        ],
+        "deferred": []
+      },
+      {
+        "ready": 1497.4,
+        "save": 103.6,
+        "search": 145.4,
+        "insights": 55.2,
+        "elements": 80150,
+        "mounted": 5000,
+        "matches": 667,
+        "months": [
+          71,
+          75,
+          73,
+          67,
+          61,
+          78,
+          59,
+          57,
+          55,
+          69,
+          2,
+          0
+        ],
+        "startup": [
+          "app.js"
+        ],
+        "deferred": []
+      },
+      {
+        "ready": 852.9,
+        "save": 117.1,
+        "search": 151.4,
+        "insights": 55.8,
+        "elements": 80150,
+        "mounted": 5000,
+        "matches": 667,
+        "months": [
+          71,
+          75,
+          73,
+          67,
+          61,
+          78,
+          59,
+          57,
+          55,
+          69,
+          2,
+          0
+        ],
+        "startup": [
+          "app.js"
+        ],
+        "deferred": []
+      },
+      {
+        "ready": 818.2,
+        "save": 120.9,
+        "search": 157,
+        "insights": 94.4,
+        "elements": 80150,
+        "mounted": 5000,
+        "matches": 667,
+        "months": [
+          71,
+          75,
+          73,
+          67,
+          61,
+          78,
+          59,
+          57,
+          55,
+          69,
+          2,
+          0
+        ],
+        "startup": [
+          "app.js"
+        ],
+        "deferred": []
+      }
+    ],
+    "summary": {
+      "ready": 1497.4,
+      "save": 120.9,
+      "search": 151.4,
+      "insights": 55.8,
+      "elements": 80150,
+      "mounted": 5000
+    }
+  },
+  "optimized": {
+    "runs": [
+      {
+        "ready": 106,
+        "save": 2.2,
+        "search": 6.6,
+        "insights": 25.5,
+        "elements": 326,
+        "mounted": 11,
+        "matches": 667,
+        "months": [
+          71,
+          75,
+          73,
+          67,
+          61,
+          78,
+          59,
+          57,
+          55,
+          69,
+          2,
+          0
+        ],
+        "startup": [
+          "app.js",
+          "chunk-CPRIGYHD.js"
+        ],
+        "deferred": [
+          "Insights-R5LUYP6J.js"
+        ]
+      },
+      {
+        "ready": 126.3,
+        "save": 1.8,
+        "search": 6,
+        "insights": 28.2,
+        "elements": 326,
+        "mounted": 11,
+        "matches": 667,
+        "months": [
+          71,
+          75,
+          73,
+          67,
+          61,
+          78,
+          59,
+          57,
+          55,
+          69,
+          2,
+          0
+        ],
+        "startup": [
+          "app.js",
+          "chunk-CPRIGYHD.js"
+        ],
+        "deferred": [
+          "Insights-R5LUYP6J.js"
+        ]
+      },
+      {
+        "ready": 116.6,
+        "save": 2,
+        "search": 6.7,
+        "insights": 23.7,
+        "elements": 326,
+        "mounted": 11,
+        "matches": 667,
+        "months": [
+          71,
+          75,
+          73,
+          67,
+          61,
+          78,
+          59,
+          57,
+          55,
+          69,
+          2,
+          0
+        ],
+        "startup": [
+          "app.js",
+          "chunk-CPRIGYHD.js"
+        ],
+        "deferred": [
+          "Insights-R5LUYP6J.js"
+        ]
+      },
+      {
+        "ready": 162.5,
+        "save": 2,
+        "search": 6.3,
+        "insights": 23.3,
+        "elements": 326,
+        "mounted": 11,
+        "matches": 667,
+        "months": [
+          71,
+          75,
+          73,
+          67,
+          61,
+          78,
+          59,
+          57,
+          55,
+          69,
+          2,
+          0
+        ],
+        "startup": [
+          "app.js",
+          "chunk-CPRIGYHD.js"
+        ],
+        "deferred": [
+          "Insights-R5LUYP6J.js"
+        ]
+      },
+      {
+        "ready": 158.4,
+        "save": 2,
+        "search": 8.3,
+        "insights": 19.6,
+        "elements": 326,
+        "mounted": 11,
+        "matches": 667,
+        "months": [
+          71,
+          75,
+          73,
+          67,
+          61,
+          78,
+          59,
+          57,
+          55,
+          69,
+          2,
+          0
+        ],
+        "startup": [
+          "app.js",
+          "chunk-CPRIGYHD.js"
+        ],
+        "deferred": [
+          "Insights-R5LUYP6J.js"
+        ]
+      }
+    ],
+    "summary": {
+      "ready": 126.3,
+      "save": 2,
+      "search": 6.6,
+      "insights": 23.7,
+      "elements": 326,
+      "mounted": 11
+    }
+  }
+}

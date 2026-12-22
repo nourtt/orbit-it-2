@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbit IT / Performance lab</title><link rel="icon" href="data:,"><link href="lab.css" rel="stylesheet"></head>
+<body><main>
+<header><span>Orbit IT</span><a href="initial/">Initial app ↗</a><a href="optimized/">Optimized app ↗</a></header>
+<section><div><h1>Performance lab</h1><p>5,000 enrolments, one shared dataset. Keep this tab in the foreground during a run.</p></div>
+<div class="actions"><button id="profile">Profile updates</button><button id="load">Test startup</button></div></section>
+<div id="note" role="status">Choose a test or open either application.</div>
+<div id="result"></div><div class="controls"><a hidden id="download" download="orbit-results.json">Save raw JSON</a>
+<button hidden id="details">View data</button></div>
+<pre hidden></pre>
+<div class="viewer"><iframe aria-hidden="true" tabindex="-1" title="Test application"></iframe></div>
+</main><script type="module" src="lab.js"></script></body></html>

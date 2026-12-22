@@ -1,0 +1,27 @@
+{
+  "name": "orbit-it-performance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs",
+    "preview": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "audit": "node scripts/audit.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.553.0",
+    "luxon": "3.7.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "react-devtools-core": "6.1.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

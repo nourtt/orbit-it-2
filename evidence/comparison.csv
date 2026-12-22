@@ -1,0 +1,14 @@
+metric,unit,initial,optimized,reduction_percent,samples_per_build
+Navigation to React mount,ms,1497.4,126.3,91.57,5
+Save to layout,ms,120.9,2,98.35,5
+Search to layout,ms,151.4,6.6,95.64,5
+First insights layout,ms,55.8,23.7,57.53,5
+DOM elements,count,80150,326,99.59,5
+Rows mounted,count,5000,11,99.78,5
+React mount render,ms,230.5,8,96.53,1
+React DevTools save render,ms,137.1,1.5,98.91,7
+RecordRow calls per save,count,5000,1,99.98,7
+Minified JS at startup,bytes,226202,154570,31.67,1
+Minified JS after insights,bytes,226202,226636,-0.19,1
+Gzip JS at startup,bytes,72720,51287,29.47,1
+Gzip JS after insights,bytes,72720,73700,-1.35,1
